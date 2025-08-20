@@ -1,0 +1,111 @@
+#!/usr/bin/env sh
+
+# ===== YABAI CONFIG FOR DEVELOPMENT =====
+# Optimized for Cursor, Claude Desktop, Terminal, and general dev work
+
+# ===== GLOBAL SETTINGS =====
+yabai -m config mouse_follows_focus          on
+yabai -m config focus_follows_mouse          off
+yabai -m config window_origin_display        default
+yabai -m config window_placement             second_child
+yabai -m config window_shadow                on
+yabai -m config window_opacity               off
+yabai -m config window_opacity_duration      0.0
+yabai -m config active_window_opacity        1.0
+yabai -m config normal_window_opacity        0.90
+yabai -m config insert_feedback_color        0xffd75f5f
+yabai -m config split_ratio                  0.50
+yabai -m config auto_balance                 off
+yabai -m config mouse_modifier               alt
+yabai -m config mouse_action1                move
+yabai -m config mouse_action2                resize
+yabai -m config mouse_drop_action            swap
+
+# ===== LAYOUT SETTINGS =====
+yabai -m config layout                       bsp
+yabai -m config top_padding                  12
+yabai -m config bottom_padding               12
+yabai -m config left_padding                 12
+yabai -m config right_padding                12
+yabai -m config window_gap                   06
+
+# ===== APP-SPECIFIC RULES =====
+
+# Development Tools - Always tile
+yabai -m rule --add app="^Cursor$" manage=on
+yabai -m rule --add app="^Visual Studio Code$" manage=on
+yabai -m rule --add app="^Terminal$" manage=on
+yabai -m rule --add app="^iTerm2$" manage=on
+yabai -m rule --add app="^Warp$" manage=on
+
+# Browsers - Tile but with specific handling
+yabai -m rule --add app="^Safari$" manage=on
+yabai -m rule --add app="^Google Chrome$" manage=on
+yabai -m rule --add app="^Arc$" manage=on
+yabai -m rule --add app="^Firefox$" manage=on
+
+# Communication - Float small windows, tile large ones
+yabai -m rule --add app="^Slack$" manage=on
+yabai -m rule --add app="^Discord$" manage=on
+yabai -m rule --add app="^Telegram$" manage=on
+
+# System/Utility Apps - Always float
+yabai -m rule --add app="^System Preferences$" manage=off
+yabai -m rule --add app="^System Settings$" manage=off
+yabai -m rule --add app="^Activity Monitor$" manage=off
+yabai -m rule --add app="^Finder$" manage=off
+yabai -m rule --add app="^Calculator$" manage=off
+yabai -m rule --add app="^Digital Color Meter$" manage=off
+yabai -m rule --add app="^ColorSync Utility$" manage=off
+yabai -m rule --add app="^Dictionary$" manage=off
+yabai -m rule --add app="^Software Update$" manage=off
+yabai -m rule --add app="^About This Mac$" manage=off
+yabai -m rule --add app="^Reminders$" manage=off
+
+# Media Apps - Float
+yabai -m rule --add app="^Music$" manage=off
+yabai -m rule --add app="^Spotify$" manage=off
+yabai -m rule --add app="^VLC$" manage=off
+yabai -m rule --add app="^QuickTime Player$" manage=off
+
+# Design/Creative - Tile large windows, float palettes
+yabai -m rule --add app="^Figma$" manage=on
+yabai -m rule --add app="^Adobe.*$" manage=on
+yabai -m rule --add app="^Sketch$" manage=on
+
+# Apps that should float with specific sizes
+yabai -m rule --add app="^Transmit$" manage=off grid=1:4:0:0:1:1
+yabai -m rule --add app="^Postgres$" manage=off grid=1:4:0:0:1:1
+yabai -m rule --add app="^ChatGPT$" manage=off grid=1:3:2:0:1:1
+yabai -m rule --add app="^Copilot$" manage=off grid=1:3:2:0:1:1
+yabai -m rule --add app="^Telegram$" manage=off grid=1:3:2:0:1:1
+yabai -m rule --add app="^WhatsApp$" manage=off grid=1:3:2:0:1:1
+yabai -m rule --add app="^CopyClip$" manage=off grid=1:5:4:0:0:1:1
+
+# Specific window rules
+yabai -m rule --add title="^(Opening|Preferences|Settings).*$" manage=off
+yabai -m rule --add title="^Archive Utility$" manage=off
+
+# ===== SPACE-SPECIFIC LAYOUTS =====
+# Space 1: Main development (BSP)
+yabai -m config --space 1 layout bsp
+
+# Space 2: Secondary development/research (BSP)
+yabai -m config --space 2 layout bsp
+
+# Space 3: Communication (Stack for focus)
+yabai -m config --space 3 layout stack
+
+# ===== INTEGRATION =====
+# Sketchybar
+yabai -m config external_bar all:32:0
+
+
+# ===== SIGNALS =====
+# Restart yabai when dock restarts
+yabai -m signal --add event=dock_did_restart action="sudo yabai --load-sa"
+
+# Auto-load scripting addition on startup
+sudo yabai --load-sa
+
+echo "yabai configuration loaded"
