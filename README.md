@@ -2,6 +2,44 @@
 
 *A comprehensive guide from WP Product Talk August 2025 with Very Good Plugins*
 
+---
+
+<div align="center">
+  
+### 🆕 NEW: Complete Technical Deep-Dive Now Available!
+
+<a href="https://wpfusion.com/business/we-built-4-tools-to-fix-our-support-pipeline-and-you-can-have-them-for-free/">
+  <img src="https://wpfusion.com/wp-content/uploads/2025/08/ai-workflows-aug-2025-1-1024x619.jpg" alt="WP Fusion Blog Post" width="640" height="384">
+</a>
+
+**[We Built 4 Tools to Fix Our Support Pipeline (and You Can Have Them for Free)](https://wpfusion.com/business/we-built-4-tools-to-fix-our-support-pipeline-and-you-can-have-them-for-free/)**
+
+*"We spent about 160 hours in August building these. And yeah, we're giving them all away for free because honestly, we'd love some help maintaining them 😉"*
+
+**What you'll get:** Complete implementation guides • Real cost breakdowns • Everything that went hilariously wrong • All 4 tools with installation instructions
+
+[**Read the Full Technical Breakdown →**](https://wpfusion.com/business/we-built-4-tools-to-fix-our-support-pipeline-and-you-can-have-them-for-free/)
+
+</div>
+
+---
+
+<div align="center">
+  
+### 📺 Watch the Full Episode
+
+<a href="https://www.youtube.com/watch?v=CVHlPDXGMmY&t=3119s">
+  <img src="https://i.ytimg.com/vi/CVHlPDXGMmY/maxresdefault.jpg" alt="WP Product Talk - AI Workflows August 2025" width="640" height="360">
+</a>
+
+**[Watch on YouTube →](https://www.youtube.com/watch?v=CVHlPDXGMmY&t=3119s)**
+
+*Deep dive into our complete AI automation setup with live demos, real-world examples, and Q&A session covering everything from Claude Desktop setup to autonomous bug fixing workflows.*
+
+**What you'll see:** Live MCP server demos • Claude fixing real bugs • Support workflow automation • Desktop productivity setup • Q&A with the community
+
+</div>
+
 ## Table of Contents
 - [The Paradigm Shift](#the-paradigm-shift)
 - [The Problem We Solved](#the-problem-we-solved)
@@ -421,19 +459,39 @@ npx @modelcontextprotocol/server-playwright@latest
 
 #### Create Custom Workflows
 
-Check out our [Claude Automation Hub](https://github.com/verygoodplugins/claude-automation-hub) for templates:
+#### The Claude Automation Hub
+
+We've open-sourced our complete automation framework in the **[Claude Automation Hub](https://github.com/verygoodplugins/claude-automation-hub)** - a comprehensive toolkit that connects Claude Desktop to virtually any service using MCP (Model Context Protocol) servers.
+
+![Claude Automation Hub - Daily Morning Workflow](images/screenshots/claude-automation-hub-morning-workflow.jpg)
+
+**What's Included:**
+- **Slack Integration** - Full AI bot capabilities with workflow steps
+- **Browser Profile Management** - Persistent login sessions for web automation  
+- **Node.js Version Management** - Automatic compatibility with NVM and other version managers
+- **Cloudflare Tunnels** - Secure, free tunneling for local development
+- **Pre-built Workflows** - Ready-to-use automation templates
+- **MCP Server Collection** - Integrations for WordPress, FreeScout, OpenMemory, and more
+
+**Sample Workflows:**
 
 **Morning Routine** (`workflows/daily/morning-routine.md`):
-- Calendar review
-- Email triage
-- Task prioritization
-- Focus block scheduling
+- Calendar review and conflict detection
+- Email triage with AI categorization
+- Task prioritization based on deadlines
+- Focus block scheduling with distraction blocking
 
 **Weekly Review** (`workflows/weekly/review-planning.md`):
-- Metrics analysis
-- Goal tracking
-- Planning session
-- Report generation
+- Automated metrics analysis across all platforms
+- Goal tracking with progress visualization  
+- AI-assisted planning session with priority recommendations
+- Stakeholder report generation and distribution
+
+**Customer Success Check-in** (`workflows/on-demand/customer-success.md`):
+- Multi-channel customer history analysis (FreeScout, WhatsApp, Gmail)
+- Sentiment analysis of recent interactions
+- Personalized outreach message generation
+- Follow-up reminder scheduling
 
 ---
 
@@ -541,13 +599,14 @@ We're still porting things. Learn from our mistake.
 ### Essential Links
 
 #### Our Tools (All Free & Open Source):
-- [Claude Automation Hub](https://github.com/verygoodplugins/claude-automation-hub) - Complete workflow library
+- **[Claude Automation Hub](https://github.com/verygoodplugins/claude-automation-hub)** - Complete MCP-based automation framework with Slack integration, browser profiles, and workflow templates
 - [WP Clean Admin](https://github.com/verygoodplugins/wp-clean-admin) - Screenshot tool
 - [FreeScout GPT Assistant](https://github.com/verygoodplugins/freescout-gpt-assistant) - AI replies
 - [FreeScout GitHub Module](https://github.com/verygoodplugins/freescout-github) - Two-way sync
 - [MCP FreeScout Server](https://github.com/verygoodplugins/mcp-freescout) - Complete automation
 
-#### Must-Read Articles:
+#### Must-Watch & Must-Read:
+- **[WP Product Talk Episode - AI Workflows](https://www.youtube.com/watch?v=CVHlPDXGMmY&t=3119s)** - Complete walkthrough with live demos
 - [We Built 4 Tools to Fix Our Support Pipeline](https://wpfusion.com/business/we-built-4-tools-to-fix-our-support-pipeline-and-you-can-have-them-for-free/)
 - [How to Run Claude Code on a Server](https://jewelhuq.medium.com/how-to-run-claude-code-on-a-server-and-access-it-anywhere-c31b31488ed9)
 - [6 MCP Servers Every Developer Needs](https://medium.com/coding-nexus/6-mcp-servers-every-developer-needs-to-try-622b3e639403)
